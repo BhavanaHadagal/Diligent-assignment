@@ -1,0 +1,23 @@
+[
+  {
+    "id": "885aefff-4836-4007-a03a-d97ed73b25a5",
+    "title": "Bus",
+    "amount": 800,
+    "category": "Travel",
+    "date": "2026-08-02"
+  },
+  {
+    "id": "73b7d7da-d0ca-40a5-9a45-b36f5fea8913",
+    "title": "Shoes",
+    "amount": 2500,
+    "category": "Shopping",
+    "date": "2026-08-03"
+  },
+  {
+    "id": "49bc9a08-a75e-4cf9-ac56-ba4e9d2fb378",
+    "title": "Bread",
+    "amount": 1080,
+    "category": "Food",
+    "date": "2026-08-04"
+  }
+]
